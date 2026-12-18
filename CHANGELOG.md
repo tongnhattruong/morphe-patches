@@ -1,3 +1,9 @@
+## [1.18.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.17.0...v1.18.0) (2026-12-18)
+
+### ✨ New Features
+
+* update patches ([850ced0](https://github.com/tongnhattruong/morphe-patches/commit/850ced0138f3bb5d708911a133d81efa5c10e442))
+
 ## [1.17.0](https://github.com/ShindouAris/morphe-patches/compare/v1.16.0...v1.17.0) (2026-12-16)
 
 ### ✨ New Features
