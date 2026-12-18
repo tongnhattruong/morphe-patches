@@ -3,11 +3,8 @@ package org.ungoogled.patches.maps.offline
 import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.patch.bytecodePatch
 import org.ungoogled.patches.maps.ui.applicationStartHookPatch
-import org.ungoogled.patches.maps.ui.markPatched
 import org.ungoogled.patches.maps.ui.sharedExtensionPatch
 import org.ungoogled.patches.shared.Constants.COMPATIBILITY_MAPS
-
-private const val PROTECTOR = "Lorg/ungoogled/ui/OfflineProtector;"
 
 @Suppress("unused")
 val protectOfflineMapsPatch = bytecodePatch(
@@ -19,6 +16,5 @@ val protectOfflineMapsPatch = bytecodePatch(
     dependsOn(sharedExtensionPatch, applicationStartHookPatch)
 
     execute {
-        markPatched("protectOfflinePatched")
     }
 }

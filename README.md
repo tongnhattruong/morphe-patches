@@ -1,5 +1,6 @@
 # Tinh chỉnh ShindouAris Patches by tongnhattruong@gmail.com
-- Sửa lỗi tải maps offline bị mất, tự khoá maps đã tải
+- Sửa lỗi tải maps offline bị mất, tự khoá Read-Only maps đã tải (v1.18.1)
+- Tự động mở quyền ghi tạm thời khi tải/cập nhật bản đồ offline, xong tự khóa lại
 
 Patches for driving apps, for use with [Morphe Manager](https://morphe.software).
 
@@ -70,7 +71,7 @@ and Brazilian Portuguese.
 ## Patches list
 
 <!-- PATCHES_START -->
-> **[v1.18.0](https://github.com/tongnhattruong/morphe-patches/releases/tag/v1.18.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**41 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.18.1](https://github.com/tongnhattruong/morphe-patches/releases/tag/v1.18.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**41 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
