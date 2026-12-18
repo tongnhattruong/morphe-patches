@@ -1,3 +1,9 @@
+## [1.18.1](https://github.com/tongnhattruong/morphe-patches/compare/v1.18.0...v1.18.1) (2026-12-18)
+
+### 🐛 Bug Fixes
+
+* bump version 1.18.1 ([9190fe5](https://github.com/tongnhattruong/morphe-patches/commit/9190fe53e860e21f252c043204bd435caf0947b9))
+
 ## [1.18.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.17.0...v1.18.0) (2026-12-18)
 
 ### ✨ New Features
