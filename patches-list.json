@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.18.1",
+  "version": "1.19.0",
   "patches": [
     {
       "name": "120 refresh rate",
@@ -760,6 +760,33 @@
           "targets": [
             {
               "version": "26.44.06.1006895251",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Protect Waze cache",
+      "description": "Sets Waze map and route cache files to read-only on startup so Waze cannot delete them when offline.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.waze",
+          "name": "Waze",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#33CCFF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.27.90.900",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 29,

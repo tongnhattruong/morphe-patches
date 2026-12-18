@@ -1,3 +1,9 @@
+## [1.19.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.18.1...v1.19.0) (2026-12-18)
+
+### ✨ New Features
+
+* add protect waze cache v1.18.2 ([690d2e9](https://github.com/tongnhattruong/morphe-patches/commit/690d2e94dccd2ff5f391a7dedfbfa219d1cb21a3))
+
 ## [1.18.1](https://github.com/tongnhattruong/morphe-patches/compare/v1.18.0...v1.18.1) (2026-12-18)
 
 ### 🐛 Bug Fixes
