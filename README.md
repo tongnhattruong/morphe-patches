@@ -1,5 +1,6 @@
 # Tinh chỉnh ShindouAris Patches by tongnhattruong@gmail.com
-- Sửa lỗi tải maps offline bị mất, tự khoá maps đã tải
+- Sửa lỗi tải maps offline bị mất, tự khoá Read-Only maps đã tải (v1.18.1)
+- Tự động mở quyền ghi tạm thời khi tải/cập nhật bản đồ offline, xong tự khóa lại
 
 Patches for driving apps, for use with [Morphe Manager](https://morphe.software).
 
