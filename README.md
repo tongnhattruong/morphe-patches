@@ -1,4 +1,4 @@
-# ShindouAris Patches
+# Tinh chỉnh ShindouAris Patches by tongnhattruong@gmail.com
 
 Patches for driving apps, for use with [Morphe Manager](https://morphe.software).
 
