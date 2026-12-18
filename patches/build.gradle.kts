@@ -14,12 +14,12 @@ group = "org.ungoogled"
 
 patches {
     about {
-        name = "ShindouAris Patches"
+        name = "Trường Patch"
         description = "Patches for Google Maps: privacy, de-Googling and UI changes. Based on the Ungoogled Maps patches by bearinmindcat."
-        source = "git@github.com:ShindouAris/morphe-patches.git"
-        author = "ShindouAris"
-        contact = "https://github.com/ShindouAris"
-        website = "https://github.com/ShindouAris/morphe-patches"
+        source = "git@github.com:tongnhattruong/morphe-patches.git"
+        author = "Trường"
+        contact = "https://github.com/tongnhattruong"
+        website = "https://github.com/tongnhattruong/morphe-patches"
         license = "GPLv3"
     }
 }
