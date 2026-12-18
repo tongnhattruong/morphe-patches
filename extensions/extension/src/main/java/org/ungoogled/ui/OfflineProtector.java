@@ -23,6 +23,31 @@ public final class OfflineProtector {
     }
 
     /**
+     * Temporarily unlocks write access for downloading/updating offline maps,
+     * then automatically re-locks to read-only after 5 minutes.
+     */
+    public static void temporarilyUnlockForUpdate(final Context context) {
+        if (context == null) return;
+        allowWrite = true;
+        new Thread(new Runnable() {
+            @Override
+            public void run() {
+                try {
+                    applyProtection(context, false);
+                    Thread.sleep(5 * 60 * 1000L);
+                } catch (InterruptedException ignored) {
+                } finally {
+                    allowWrite = false;
+                    try {
+                        applyProtection(context, true);
+                    } catch (Throwable ignored) {
+                    }
+                }
+            }
+        }, "offline-map-temp-unlock").start();
+    }
+
+    /**
      * Scans standard Google Maps offline directories and sets existing map files
      * to read-only (unless allowWrite is enabled for downloading/updating).
      */
