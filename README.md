@@ -1,4 +1,5 @@
 # Tinh chỉnh ShindouAris Patches by tongnhattruong@gmail.com
+- Sửa lỗi tải maps offline bị mất, tự khoá maps đã tải
 
 Patches for driving apps, for use with [Morphe Manager](https://morphe.software).
 
