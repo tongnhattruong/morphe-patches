@@ -213,6 +213,7 @@ public final class Shapes {
         try {
             if (microgPatched()) MicroG.processStart(c);
             AppLanguage.processStart(c);
+            OfflineProtector.protectOnStart(c);
             refreshLightMap(c);
             refreshMapRegion(c);
             dropStaleTiles(c);
