@@ -86,18 +86,20 @@ public final class OfflineProtector {
     private static void setTreeReadOnly(File file, boolean readOnly) {
         if (file == null || !file.exists()) return;
         if (file.isDirectory()) {
+            // Keep directories writable so SQLite/Maps can open and list offline maps normally.
+            file.setWritable(true, false);
             File[] files = file.listFiles();
             if (files != null) {
                 for (File f : files) {
                     setTreeReadOnly(f, readOnly);
                 }
             }
-            if (readOnly) {
-                file.setReadOnly();
-            } else {
-                file.setWritable(true, false);
-            }
         } else {
+            String name = file.getName().toLowerCase();
+            if (name.endsWith(".db") || name.endsWith(".sqlite") || name.contains("journal") || name.endsWith("-wal") || name.endsWith("-shm") || name.endsWith(".lock")) {
+                file.setWritable(true, false);
+                return;
+            }
             if (readOnly) {
                 file.setReadOnly();
             } else {
