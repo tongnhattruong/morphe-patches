@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-18T14:44:27",
-  "description": "## [1.19.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.18.1...v1.19.0) (2026-12-18)\n\n### ✨ New Features\n\n* add protect waze cache v1.18.2 ([690d2e9](https://github.com/tongnhattruong/morphe-patches/commit/690d2e94dccd2ff5f391a7dedfbfa219d1cb21a3))",
-  "download_url": "https://github.com/tongnhattruong/morphe-patches/releases/download/v1.19.0/patches-1.19.0.mpp",
+  "created_at": "2026-12-19T11:09:23",
+  "description": "## [1.19.1](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.0...v1.19.1) (2026-12-19)\n\n### 🐛 Bug Fixes\n\n* hook OfflineProtector on startup v1.18.3 ([824d507](https://github.com/tongnhattruong/morphe-patches/commit/824d507996553ab23b0241c72168dd3122b92d70))",
+  "download_url": "https://github.com/tongnhattruong/morphe-patches/releases/download/v1.19.1/patches-1.19.1.mpp",
   "signature_download_url": "",
-  "version": "1.19.0"
+  "version": "1.19.1"
 }
