@@ -1,3 +1,9 @@
+## [1.19.1](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.0...v1.19.1) (2026-12-19)
+
+### 🐛 Bug Fixes
+
+* hook OfflineProtector on startup v1.18.3 ([824d507](https://github.com/tongnhattruong/morphe-patches/commit/824d507996553ab23b0241c72168dd3122b92d70))
+
 ## [1.19.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.18.1...v1.19.0) (2026-12-18)
 
 ### ✨ New Features
