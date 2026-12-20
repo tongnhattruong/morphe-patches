@@ -68,7 +68,8 @@ public final class OfflineProtector {
         if (context == null) return;
         File[] roots = new File[] {
             context.getFilesDir(),
-            context.getExternalFilesDir(null)
+            context.getExternalFilesDir(null),
+            context.getDir("offline_hashes", Context.MODE_PRIVATE)
         };
         for (File root : roots) {
             if (root == null || !root.exists()) continue;
