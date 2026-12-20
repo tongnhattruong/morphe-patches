@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.19.3",
+  "version": "1.20.0",
   "patches": [
     {
       "name": "120 refresh rate",
@@ -799,7 +799,7 @@
     },
     {
       "name": "Protect offline maps",
-      "description": "Sets downloaded offline map files to read-only on startup so Google Maps cannot delete them when offline or when microG account verification fails.",
+      "description": "Protects downloaded offline map files and caches the active offline map database path so Maps keeps offline maps accessible even when signed out or offline.",
       "default": true,
       "category": null,
       "compatiblePackages": [

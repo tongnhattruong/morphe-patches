@@ -1,3 +1,9 @@
+## [1.20.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.3...v1.20.0) (2026-12-20)
+
+### ✨ New Features
+
+* cache offline map db path across signed-out state ([79cd204](https://github.com/tongnhattruong/morphe-patches/commit/79cd204157d73866235322ec77db5be742acdc32))
+
 ## [1.19.3](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.2...v1.19.3) (2026-12-20)
 
 ### 🐛 Bug Fixes

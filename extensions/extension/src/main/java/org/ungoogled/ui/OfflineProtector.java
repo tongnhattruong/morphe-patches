@@ -1,6 +1,7 @@
 package org.ungoogled.ui;
 
 import android.content.Context;
+import android.content.SharedPreferences;
 import java.io.File;
 
 /**
@@ -9,9 +10,22 @@ import java.io.File;
  */
 public final class OfflineProtector {
 
+    private static final String PREFS = "offline_protector_prefs";
+    private static final String KEY_LAST_DB = "last_offline_db";
     private static volatile boolean allowWrite = false;
 
     private OfflineProtector() {
+    }
+
+    public static String resolveOfflineDb(String path) {
+        Context c = Shapes.appContext();
+        if (c == null) return path;
+        SharedPreferences prefs = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
+        if (path != null && !path.isEmpty()) {
+            prefs.edit().putString(KEY_LAST_DB, path).apply();
+            return path;
+        }
+        return prefs.getString(KEY_LAST_DB, null);
     }
 
     public static void setAllowWrite(boolean allow) {
