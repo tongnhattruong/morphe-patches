@@ -71,7 +71,7 @@ and Brazilian Portuguese.
 ## Patches list
 
 <!-- PATCHES_START -->
-> **[v1.19.2](https://github.com/tongnhattruong/morphe-patches/releases/tag/v1.19.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**42 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.19.3](https://github.com/tongnhattruong/morphe-patches/releases/tag/v1.19.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**42 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
