@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-19T12:17:18",
-  "description": "## [1.19.2](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.1...v1.19.2) (2026-12-19)\n\n### 🐛 Bug Fixes\n\n* keep offline map directories and db writable ([bce4dcf](https://github.com/tongnhattruong/morphe-patches/commit/bce4dcfd1c3820e6aa5bed77caaafa715b1219b0))",
-  "download_url": "https://github.com/tongnhattruong/morphe-patches/releases/download/v1.19.2/patches-1.19.2.mpp",
+  "created_at": "2026-12-20T04:03:52",
+  "description": "## [1.19.3](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.2...v1.19.3) (2026-12-20)\n\n### 🐛 Bug Fixes\n\n* protect offline_hashes directory ([a985e93](https://github.com/tongnhattruong/morphe-patches/commit/a985e93cf08c773eafa72211e6de4c533abea717))",
+  "download_url": "https://github.com/tongnhattruong/morphe-patches/releases/download/v1.19.3/patches-1.19.3.mpp",
   "signature_download_url": "",
-  "version": "1.19.2"
+  "version": "1.19.3"
 }
