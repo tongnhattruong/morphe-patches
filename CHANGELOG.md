@@ -1,3 +1,9 @@
+## [1.19.3](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.2...v1.19.3) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* protect offline_hashes directory ([a985e93](https://github.com/tongnhattruong/morphe-patches/commit/a985e93cf08c773eafa72211e6de4c533abea717))
+
 ## [1.19.2](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.1...v1.19.2) (2026-12-19)
 
 ### 🐛 Bug Fixes
