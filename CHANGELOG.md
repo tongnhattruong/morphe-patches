@@ -1,3 +1,9 @@
+## [1.21.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.20.0...v1.21.0) (2026-12-23)
+
+### ✨ New Features
+
+* add upstream Waze traffic and satellite features ([a37cbf5](https://github.com/tongnhattruong/morphe-patches/commit/a37cbf5341a58ad2c745ac14ab8531adae26fcda))
+
 ## [1.20.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.3...v1.20.0) (2026-12-20)
 
 ### ✨ New Features
