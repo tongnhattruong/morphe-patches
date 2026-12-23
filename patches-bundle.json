@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-20T04:08:42",
-  "description": "## [1.20.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.19.3...v1.20.0) (2026-12-20)\n\n### ✨ New Features\n\n* cache offline map db path across signed-out state ([79cd204](https://github.com/tongnhattruong/morphe-patches/commit/79cd204157d73866235322ec77db5be742acdc32))",
-  "download_url": "https://github.com/tongnhattruong/morphe-patches/releases/download/v1.20.0/patches-1.20.0.mpp",
+  "created_at": "2026-12-23T00:05:23",
+  "description": "## [1.21.0](https://github.com/tongnhattruong/morphe-patches/compare/v1.20.0...v1.21.0) (2026-12-23)\n\n### ✨ New Features\n\n* add upstream Waze traffic and satellite features ([a37cbf5](https://github.com/tongnhattruong/morphe-patches/commit/a37cbf5341a58ad2c745ac14ab8531adae26fcda))",
+  "download_url": "https://github.com/tongnhattruong/morphe-patches/releases/download/v1.21.0/patches-1.21.0.mpp",
   "signature_download_url": "",
-  "version": "1.20.0"
+  "version": "1.21.0"
 }
