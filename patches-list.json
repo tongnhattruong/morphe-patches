@@ -1122,8 +1122,35 @@
       "options": []
     },
     {
+      "name": "Patched YouTube Music",
+      "description": "Adds installed Morphe or ReVanced YouTube Music builds that expose the Waze audio SDK.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.waze",
+          "name": "Waze",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#33CCFF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.27.90.900",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Waze Mod",
-      "description": "Adds the Waze Mod to Waze: its alert lists, speed signs, HUD link, settings and more.",
+      "description": "Adds the Waze Mod to Waze: alert lists, speed signs, HUD link, settings and more. Includes optional alternative live traffic and Google Maps or Mapbox satellite layers, plus a redesigned settings screen and background audio support.",
       "default": false,
       "category": null,
       "compatiblePackages": [
